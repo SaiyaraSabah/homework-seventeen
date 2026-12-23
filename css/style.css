@@ -1,0 +1,109 @@
+*{
+    margin: 0px;
+    padding: 0; 
+}
+body{
+    background: rgb(196, 196, 228);
+}
+.container{
+    width: 1420px;
+    margin: 0 auto;
+}
+
+
+.dont-click-btn {
+    margin-top: 20px;
+  background-image: linear-gradient(to right, #cb2d3e 0%, #ef473a 51%, #cb2d3e 100%);
+  background-size: 200% auto;
+  padding: 15px 40px;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(239, 71, 58, 0.4);
+  transition: all 0.4s ease;
+}
+
+.dont-click-btn:hover {
+  background-position: right center;
+  box-shadow: 0 6px 20px rgba(239, 71, 58, 0.7);
+  animation: shake 0.4s ease-in-out;
+}
+
+
+.dont-click-btn:active {
+  transform: scale(0.95);
+}
+
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+}
+
+/* .box{
+    height: 300px;
+    width: 300px;
+    background: grey;
+    border-radius: 10px;
+    margin-top: 50px;
+} */
+
+
+.containertwo{
+    width: 1420px;
+    margin: 30px;
+}
+
+
+button {
+  background-image: linear-gradient(to right, #cb2d3e 0%, #ef473a 51%, #cb2d3e 100%);
+  background-size: 200% auto;
+  padding: 15px 40px;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(239, 71, 58, 0.4);
+  transition: all 0.4s ease;
+}
+
+button:hover {
+  background-position: right center;
+  box-shadow: 0 6px 20px rgba(239, 71, 58, 0.7);
+  animation: shake 0.4s ease-in-out;
+}
+
+
+button:active {
+  transform: scale(0.95);
+}
+
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+}
+
+.boxtwo{
+    height: 300px;
+    width: 300px;
+    background: grey;
+    border-radius: 10px;
+    margin-top: 50px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
